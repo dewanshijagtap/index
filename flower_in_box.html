@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Collections</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      background: #fff;
+      color: #000;
+    }
+
+    .collections {
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .collections h2 {
+      font-size: 1.8rem;
+      letter-spacing: 2px;
+      margin-bottom: 40px;
+    }
+
+    .collection-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .collection-box {
+      position: relative;
+      overflow: hidden;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      background: #fff;
+      transition: transform 0.3s ease;
+    }
+
+    .collection-box:hover {
+      transform: translateY(-5px);
+    }
+
+    .collection-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .collection-box:hover img {
+      transform: scale(1.05);
+    }
+
+    .collection-box h3 {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      letter-spacing: 1px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin: 15px 0 25px 0;
+      padding: 10px 25px;
+      text-decoration: none;
+      border: 1px solid #000;
+      color: #000;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #000;
+      color: #fff;
+    }
+
+    /* Responsive for tablet */
+    @media (max-width: 992px) {
+      .collection-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Responsive for mobile */
+    @media (max-width: 600px) {
+      .collection-container {
+        grid-template-columns: 1fr;
+      }
+
+      .collections h2 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="collections">
+    <h2>SHOP COLLECTIONS</h2>
+    <div class="collection-container">
+
+      <div class="collection-box">
+        <img src="https://theflowercompany.in/cdn/shop/files/collection_1_1800x.png?v=1686725089" alt="Classic Cubo">
+        <h3>CLASSIC CUBO</h3>
+        <a href="classic-cubo.html" class="btn">VIEW PRODUCTS</a>
+      </div>
+
+      <div class="collection-box">
+        <img src="https://theflowercompany.in/cdn/shop/files/collection_2_1800x.png?v=1686725089" alt="Classic Grande">
+        <h3>CLASSIC GRANDE</h3>
+        <a href="classic-grande.html" class="btn">VIEW PRODUCTS</a>
+      </div>
+
+      <div class="collection-box">
+        <img src="https://theflowercompany.in/cdn/shop/files/collection_3_1800x.png?v=1686725089" alt="Petite Ronde">
+        <h3>PETITE RONDE</h3>
+        <a href="petite-ronde.html" class="btn">VIEW PRODUCTS</a>
+      </div>
+
+    </div>
+  </section>
+
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop Collections</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fff;
+      color: #000;
+    }
+
+    section.collections {
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    section.collections h2 {
+      font-size: 1.8rem;
+      letter-spacing: 2px;
+      margin-bottom: 40px;
+    }
+
+    .collection-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .collection-box {
+      position: relative;
+      overflow: hidden;
+      border-radius: 10px;
+      background-color: #fff;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .collection-box:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .collection-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .collection-box:hover img {
+      transform: scale(1.05);
+    }
+
+    .collection-content {
+      position: absolute;
+      bottom: 20px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      background: rgba(0, 0, 0, 0.45);
+      color: #fff;
+      padding: 20px;
+      border-radius: 0 0 10px 10px;
+    }
+
+    .collection-content h3 {
+      font-size: 1.2rem;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 25px;
+      border: 1px solid #fff;
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #fff;
+      color: #000;
+    }
+
+    /* Tablet View */
+    @media (max-width: 992px) {
+      .collection-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Mobile View */
+    @media (max-width: 600px) {
+      .collection-container {
+        grid-template-columns: 1fr;
+      }
+
+      section.collections h2 {
+        font-size: 1.5rem;
+      }
+
+      .collection-content h3 {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <section class="collections">
+    <h2>SHOP COLLECTIONS</h2>
+
+    <div class="collection-container">
+
+      <div class="collection-box">
+        <a href="classic-cubo.html">
+          <img src="https://images.pexels.com/photos/1488310/pexels-photo-1488310.jpeg" alt="Classic Cubo">
+          <div class="collection-content">
+            <h3>CLASSIC CUBO</h3>
+            <a href="classic-cubo.html" class="btn">VIEW PRODUCTS</a>
+          </div>
+        </a>
+      </div>
+
+      <div class="collection-box">
+        <a href="classic-grande.html">
+          <img src="https://images.pexels.com/photos/15868193/pexels-photo-15868193.jpeg" alt="Classic Grande">
+          <div class="collection-content">
+            <h3>CLASSIC GRANDE</h3>
+            <a href="classic-grande.html" class="btn">VIEW PRODUCTS</a>
+          </div>
+        </a>
+      </div>
+
+      <div class="collection-box">
+        <a href="petite-ronde.html">
+          <img src="https://images.pexels.com/photos/1809337/pexels-photo-1809337.jpeg" alt="Petite Ronde">
+          <div class="collection-content">
+            <h3>PETITE RONDE</h3>
+            <a href="petite-ronde.html" class="btn">VIEW PRODUCTS</a>
+          </div>
+        </a>
+      </div>
+
+    </div>
+  </section>
+</body>
+</html>
